@@ -40,7 +40,7 @@ body:is(.home-badge-design,.ad-badge-design) :is(#plp,#boxing-page) .home-benefi
  body.site-badge-design #pnHeader .pn-nav,body.site-badge-design #pnHeader .pn-cta{display:none!important}
  body.site-badge-design #pnHeader .pn-burger{display:flex!important;padding:12px 0 12px 12px}
  body.site-badge-design #pnHeader .pn-burger span{background:var(--home-cream)}
- body.home-badge-design #plp .vhero{display:flex!important;flex-direction:column!important;justify-content:flex-end;min-height:560px!important;min-height:clamp(500px,72svh,680px)!important;align-items:stretch!important;overflow:hidden}
+ body.home-badge-design #plp .vhero{display:flex!important;flex-direction:column!important;justify-content:flex-end;min-height:515px!important;min-height:clamp(460px,66svh,625px)!important;align-items:stretch!important;overflow:hidden}
  body.home-badge-design #plp .vhero video{object-position:58% center}
  body.home-badge-design #plp .vhero .vhero-in{padding:230px 22px 25px!important;margin:0!important;width:100%!important}
  body.home-badge-design #plp .vhero-title{font-size:clamp(37px,9.8vw,65px);line-height:.98;margin-bottom:12px}
@@ -105,3 +105,7 @@ body.site-badge-design h1{letter-spacing:-.015em!important}
 
 /* Solid white support copy across dark hero layouts. */
 body.site-badge-design :is(.ph-wrap .ph-sub,.pm-hero-v2__sub,.pm-hero-v2__copy,.pt-hero-copy,.nc-hero-copy){color:#fff!important}
+
+@media (max-width:760px){
+  body.ad-badge-design #punch-trial-hero .pth-wrap{min-height:clamp(515px,75svh,715px)!important}
+}
