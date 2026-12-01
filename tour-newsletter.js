@@ -54,8 +54,8 @@ function init(){
   sec.innerHTML='<div class="ptn-shell"><div class="ptn-grid"><div>'+
     '<p class="ptn-eyebrow">A look inside PUNCH</p><h2 id="ptn-title">SEE PUNCH BEFORE YOUR FIRST CLASS</h2>'+
     '<p class="ptn-description">Take a quick tour of PUNCH Boxing &amp; Fitness with Coach Anthony. See the gym, punching bags, strength-training areas, and the welcoming space where our non-contact boxing and strength workouts happen.</p>'+
-    '<div class="ptn-buttons"><a class="ptn-btn ptn-red" href="https://punchpgh.com/free-trial">CLAIM A FREE CLASS</a>'+
-    '<a class="ptn-btn ptn-white" href="https://punchpgh.com/punch-ad-trials">TRY ONE WEEK UNLIMITED — $19.99</a>'+
+    '<div class="ptn-buttons"><a class="ptn-btn ptn-red" href="https://punchpgh.pushpress.com/landing/plans/plan_c63218daed254b/login">CLAIM A FREE CLASS</a>'+
+    '<a class="ptn-btn ptn-white" href="https://punchpgh.pushpress.com/landing/plans/plan_514ed15d56fc40/login">TRY ONE WEEK UNLIMITED — $19.99</a>'+
     '<a class="ptn-btn ptn-outline" href="#punch-email-list">JOIN THE PUNCH EMAIL LIST</a></div></div>'+
     '<div class="ptn-frame"><div class="ptn-frame-title">TAKE A TOUR OF PUNCH</div>'+
     '<div class="ptn-video"><iframe loading="lazy" title="Tour of PUNCH Boxing & Fitness with Coach Anthony" src="https://www.youtube-nocookie.com/embed/g7Gp73YFn7g" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div></div></div>'+
