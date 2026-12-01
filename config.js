@@ -360,10 +360,12 @@ window.PUNCH_CONFIG = {
     var classPreview = plp.querySelector('[data-section="class-look"]');
     var programs = plp.querySelector('[data-section="programs"]');
 
+    var tour = document.getElementById("punch-tour-newsletter");
     var cursor = hero;
     if (cursor && stats) cursor = moveAfter(stats, cursor);
     if (cursor && community) cursor = moveAfter(community, cursor);
     if (cursor && programs) cursor = moveAfter(programs, cursor);
+    if (programs && tour) cursor = moveAfter(tour, programs);
     if (cursor && heroStmt) cursor = moveAfter(heroStmt, cursor);
     if (cursor && trainingSection) cursor = moveAfter(trainingSection, cursor);
     if (cursor && boxingPace) cursor = moveAfter(boxingPace, cursor);
