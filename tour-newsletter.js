@@ -62,9 +62,9 @@ function init(){
     '<div class="ptn-news" id="punch-email-list"><div class="ptn-news-grid"><div><h3>STAY IN THE PUNCH LOOP</h3>'+
     '<p>Get PUNCH news, fitness tips, special offers, upcoming events, and new ways to keep moving.</p></div>'+
     newsletter()+'</div></div></div>';
-  var homeStatement=document.querySelector("body.home-badge-design #plp [data-section=\"hero-stmt\"]");
-  if(homeStatement){
-    homeStatement.before(sec);
+  var homePrograms=document.querySelector("body.home-badge-design #plp [data-section=\"programs\"]");
+  if(homePrograms){
+    homePrograms.after(sec);
     return;
   }
   var footer=document.querySelector("footer.pf");
