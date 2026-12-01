@@ -160,17 +160,14 @@ window.PUNCH_CONFIG = {
       buildTopSlots(intro, classImgs);
     }
 
-    setText(document.querySelector('[data-text="fight.tag"]'), "Cardio / Conditioning · 45–55 min");
     setHTML(document.querySelector('[data-text="fight.name"]'), 'Cardio Boxing<span>.</span>');
     setText(document.querySelector('[data-text="fight.sub"]'), "Boxing Cardio · Technique + Conditioning");
     setText(document.querySelector('[data-text="fight.button1"]'), "Try Cardio Boxing Free →");
 
-    setText(document.querySelector('[data-text="train.tag"]'), "Strength / Resistance · 45–55 min");
     setHTML(document.querySelector('[data-text="train.name"]'), 'Boxing + Strength<span>.</span>');
     setText(document.querySelector('[data-text="train.sub"]'), "Functional Strength · Power + Resistance");
     setText(document.querySelector('[data-text="train.button1"]'), "Try Boxing + Strength Free →");
 
-    setText(document.querySelector('[data-text="sweat.tag"]'), "HIIT / Full Body · 45–55 min");
     setHTML(document.querySelector('[data-text="sweat.name"]'), 'Circuit Training<span>.</span>');
     setText(document.querySelector('[data-text="sweat.sub"]'), "HIIT · Full-Body Conditioning");
     setText(document.querySelector('[data-text="sweat.button1"]'), "Try Circuit Training Free →");

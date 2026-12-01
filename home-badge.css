@@ -10,7 +10,7 @@ body.site-badge-design #pnHeader .pn-link{color:var(--home-cream);font-size:17px
 body.site-badge-design #pnHeader .pn-link:hover,body.site-badge-design #pnHeader .pn-link:focus-visible{color:var(--home-red)}
 body.site-badge-design #pnHeader .pn-cta{border:3px solid var(--home-red);background:transparent;color:var(--home-red)!important;border-radius:16px!important;box-shadow:none;height:54px!important;min-height:54px!important;padding:0 22px!important;font-size:20px!important;font-weight:900;letter-spacing:.06em;white-space:nowrap}
 body.site-badge-design #pnHeader .pn-cta:hover{background:var(--home-red);color:var(--home-black)!important;transform:none}
-body.home-badge-design #plp .vhero{min-height:clamp(570px,46vw,710px)!important;max-height:none!important;align-items:flex-end!important;background:var(--home-black)}
+body.home-badge-design #plp .vhero{min-height:clamp(584.25px,47.15vw,727.75px)!important;max-height:none!important;align-items:flex-end!important;background:var(--home-black)}
 body.home-badge-design #plp .vhero video{position:absolute!important;inset:0!important;width:100%!important;height:100%!important;object-fit:cover;object-position:center}
 body.home-badge-design #plp .vhero-ov{inset:0!important;height:auto!important;background:linear-gradient(0deg,rgba(8,11,14,.95),rgba(8,11,14,.3) 55%,rgba(8,11,14,.06)),linear-gradient(90deg,rgba(8,11,14,.32),transparent 75%)!important}
 body.home-badge-design #plp .vhero .vhero-in{width:100%;max-width:1440px!important;margin:0 auto;padding:170px clamp(24px,5vw,72px) 36px!important;background:transparent!important}
@@ -75,7 +75,7 @@ body.home-badge-design #plp .vhero-sub.hero-support-title{font-family:'Barlow Co
 }
 
 /* Ad heroes share the homepage's cream/red palette and athletic typography. */
-body.ad-badge-design :is(#punch-trial-hero .pth-wrap,#boxing-page .bx-hero){position:relative;display:flex;align-items:flex-end;aspect-ratio:auto;min-height:clamp(570px,46vw,710px)!important;background:var(--home-black);padding-top:0}
+body.ad-badge-design :is(#punch-trial-hero .pth-wrap,#boxing-page .bx-hero){position:relative;display:flex;align-items:flex-end;aspect-ratio:auto;min-height:clamp(584.25px,47.15vw,727.75px)!important;background:var(--home-black);padding-top:0}
 body.ad-badge-design :is(#punch-trial-hero .pth-video,#boxing-page .bx-hero video){position:absolute!important;inset:0!important;width:100%!important;height:100%!important;object-fit:cover}
 body.ad-badge-design :is(#punch-trial-hero .pth-overlay,#boxing-page .bx-hero-overlay){inset:0;height:auto;background:linear-gradient(0deg,rgba(8,11,14,.96),rgba(8,11,14,.38) 55%,rgba(8,11,14,.08)),linear-gradient(90deg,rgba(8,11,14,.45),transparent 80%)}
 body.ad-badge-design :is(#punch-trial-hero .pth-content,#boxing-page .bx-hero-content){box-sizing:border-box;width:100%;max-width:1440px!important;margin:auto auto 0;padding:120px clamp(24px,5vw,72px) 36px!important;background:transparent}

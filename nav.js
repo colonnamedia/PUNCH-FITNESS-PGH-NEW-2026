@@ -197,9 +197,6 @@
   }
 
   function loadPageEnhancements(){
-    if (/^\/classes\/?$/.test(location.pathname) && !document.querySelector('script[data-punch-classes-experiences]')) {
-      var extra = document.createElement('script'); extra.src = '/classes-experiences.js'; extra.defer = true; extra.setAttribute('data-punch-classes-experiences','1'); document.head.appendChild(extra);
-    }
     if (/^\/boxing-gloves-for-fitness-classes\/?$/.test(location.pathname) && !document.querySelector('script[data-punch-equipment-ads]')) {
       var ads = document.createElement('script'); ads.src = '/equipment-ads.js'; ads.defer = true; ads.setAttribute('data-punch-equipment-ads','1'); document.head.appendChild(ads);
     }
