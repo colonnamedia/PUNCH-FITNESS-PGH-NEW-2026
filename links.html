@@ -31,27 +31,46 @@ h1,.card h2,.price{font:900 clamp(36px,6vw,52px)/.96 'Barlow Condensed',sans-ser
 .channel,.video-title{display:block;padding:14px 18px;font-weight:750}.channel{display:flex;align-items:center;justify-content:space-between;gap:8px}.channel small{color:#eee;background:#39393d;padding:5px 10px;border-radius:18px}
 .preview{position:relative;display:block}.preview img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover}.play{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);display:grid;place-items:center;width:52px;height:52px;background:#faf7f1;color:#151517;border-radius:50%;box-shadow:0 2px 12px #0006}
 .video{display:block}.card:hover,.feature:focus-within,.other a:hover{border-color:#dc5759}
+
+.card{min-width:0;padding:0;gap:0;overflow:hidden;border-radius:16px}
+.card .offer-head{padding:16px 18px;background:#29292c;border-bottom:1px solid #47474a;justify-content:space-between}
+.card .price{margin:0;color:#fff;font-size:30px}
+.card h2{padding:18px 18px 8px}.card p{padding:0 18px;color:#e0dedb}
+.card ul{list-style:none;margin:16px 18px;padding:0}.card li{position:relative;padding-left:22px}.card li::before{content:"✓";position:absolute;left:0;color:#ff7778}
+.card small{padding:0 18px 14px;color:#c6c5c5;margin-top:auto}
+.actions{display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:0 14px 16px;width:100%}
+.actions a{border-radius:9px;padding:12px 4px;text-align:center;font-weight:750;font-size:15px}.details{background:#353539;color:white}.signup{background:#bf242b;color:white}
+.dots{display:none}.videos,.shorts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.videos .feature,.shorts .feature{margin:0}.shorts .preview img{aspect-ratio:9/16}
+@media(max-width:600px){.offers{grid-auto-columns:82%;scrollbar-width:none;margin:0}.offers::-webkit-scrollbar{display:none}.dots{display:flex;justify-content:center}.dots button{border:0;background:transparent;padding:8px;cursor:pointer}.dots button::after{content:"";display:block;width:7px;height:7px;background:#727276;border-radius:8px}.dots button[aria-pressed=true]::after{width:19px;background:#f6efea}.videos{grid-template-columns:1fr}.shorts .video-title{font-size:15px;padding:10px}}
 </style></head><body><main>
 <header><picture><source media="(max-width:760px)" srcset="/assets/punch-badge-square.svg"><img src="/assets/punch-badge-wide.svg" alt="PUNCH Boxing &amp; Fitness"></picture><p>South Hills · Pittsburgh, PA</p></header>
 <a class="website" href="/">Visit the PUNCH website <span aria-hidden="true">→</span></a>
 <section aria-labelledby="offers-title"><h1 class="section-label" id="offers-title">Choose your trial</h1>
 <div class="offers" tabindex="0" role="region" aria-label="Trial offers">
-<a class="card" href="https://punchpgh.pushpress.com/go/plans/plan_c63218daed254b">
-  <div class="offer-head"><img src="/assets/punch-pittsburgh-11-mobile.webp" width="60" height="60" alt=""><div><h2>First class</h2><span class="price">Free</span></div></div>
-  <p>Meet your coach and try one full workout. We’ll get you set up with gloves and show you around before class.</p><ul><li>Use within 7 days</li><li>No credit card required</li><li>For local residents with ID</li></ul>
-  <span class="action">Claim your class →</span>
-</a>
-<a class="card" href="https://punchpgh.pushpress.com/go/plans/plan_514ed15d56fc40">
-  <div class="offer-head"><img src="/assets/punch-pittsburgh-2-mobile.webp" width="60" height="60" alt=""><div><h2>One week unlimited</h2><span class="price">$19.99</span></div></div>
-  <p>Find the workout you’ll come back for. Try boxing cardio, boxing plus strength, and circuit training in one week.</p><ul><li>Unlimited core classes for 7 days</li><li>One-time payment</li><li>For local residents with ID</li></ul>
-  <span class="action">Start your week →</span>
-</a>
-</div></section>
+<article class="card">
+<div class="offer-head"><img src="/assets/punch-pittsburgh-11-mobile.webp" alt="" width="60" height="60"><strong class="price">Free</strong></div>
+<h2>First class</h2><p>Try a coach-led boxing or strength workout at your own pace.</p><ul><li>One full class</li><li>Gloves available at the studio</li><li>Use within 7 days</li><li>No credit card required</li></ul>
+<small>For local residents with ID</small>
+<div class="actions"><a class="details" href="/free-trial#trial-options" aria-label="View trial details for First class">View details</a><a class="signup" href="https://punchpgh.pushpress.com/go/plans/plan_c63218daed254b">Claim class →</a></div></article>
+<article class="card">
+<div class="offer-head"><img src="/assets/punch-pittsburgh-2-mobile.webp" alt="" width="60" height="60"><strong class="price">$19.99</strong></div>
+<h2>One week unlimited</h2><p>Try all three class formats and find the mix of cardio and strength that fits your week.</p><ul><li>Unlimited core classes for 7 days</li><li>FIGHT boxing cardio</li><li>TRAIN boxing + strength</li><li>SWEAT circuit training</li></ul>
+<small>For local residents with ID</small>
+<div class="actions"><a class="details" href="/free-trial#trial-options" aria-label="View trial details for One week unlimited">View details</a><a class="signup" href="https://punchpgh.pushpress.com/go/plans/plan_514ed15d56fc40">Start week →</a></div></article></div><div class="dots" aria-label="Select trial"><button type="button" aria-label="Show First class" aria-pressed="true"></button><button type="button" aria-label="Show One week unlimited" aria-pressed="false"></button></div></section>
 <h2 class="section-label">Programs &amp; coaching</h2>
 <nav class="other" aria-label="Programs and coaching"><a href="/youth-boxing-camp">Youth Boxing <span aria-hidden="true">→</span></a><a href="/senior-fitness-and-boxing-pittsburgh">Senior Fit &amp; Parkinson’s Boxing <span aria-hidden="true">→</span></a><a href="/careers">Interested in coaching at PUNCH? <span aria-hidden="true">→</span></a></nav>
 <section aria-labelledby="featured"><h2 class="section-label" id="featured">Featured on YouTube</h2>
-<article class="feature"><a class="channel" href="https://youtube.com/@pittsburghpunch"><span>@pittsburghpunch</span><small>View channel ↗</small></a>
-<a class="video" href="https://www.youtube.com/watch?v=0DcYzEEfR1Q"><span class="preview"><img loading="lazy" src="https://i.ytimg.com/vi/0DcYzEEfR1Q/hqdefault.jpg" alt=""><span aria-hidden="true" class="play">▶</span></span><span class="video-title">Inside a Full Class at PUNCH</span></a></article>
-<article class="feature"><a class="channel" href="https://youtube.com/@pittsburghpunch"><span>@pittsburghpunch</span><small>View channel ↗</small></a>
-<a class="video" href="https://www.youtube.com/watch?v=R0XoemfxAUI"><span class="preview"><img loading="lazy" src="https://i.ytimg.com/vi/R0XoemfxAUI/hqdefault.jpg" alt=""><span aria-hidden="true" class="play">▶</span></span><span class="video-title">Fight. Train. Sweat. Repeat.</span></a></article>
-</section></main></body></html>
+<a class="channel" href="https://youtube.com/@pittsburghpunch"><span>@pittsburghpunch</span><small>View channel ↗</small></a><div class="videos"><a class="video feature" href="https://www.youtube.com/watch?v=0DcYzEEfR1Q"><span class="preview"><img loading="lazy" src="https://i.ytimg.com/vi/0DcYzEEfR1Q/hqdefault.jpg" alt=""><span class="play" aria-hidden="true">▶</span></span><span class="video-title">Inside a Full Class at PUNCH</span></a>
+<a class="video feature" href="https://www.youtube.com/watch?v=010CKYV_SOI"><span class="preview"><img loading="lazy" src="https://i.ytimg.com/vi/010CKYV_SOI/hqdefault.jpg" alt=""><span class="play" aria-hidden="true">▶</span></span><span class="video-title">Boxing &amp; Fitness with Madison</span></a>
+<a class="video feature" href="https://www.youtube.com/watch?v=R0XoemfxAUI"><span class="preview"><img loading="lazy" src="https://i.ytimg.com/vi/R0XoemfxAUI/hqdefault.jpg" alt=""><span class="play" aria-hidden="true">▶</span></span><span class="video-title">PUNCH overview · Fight. Train. Sweat. Repeat.</span></a>
+<a class="video feature" href="https://www.youtube.com/watch?v=4A52mHSfiRI"><span class="preview"><img loading="lazy" src="https://i.ytimg.com/vi/4A52mHSfiRI/hqdefault.jpg" alt=""><span class="play" aria-hidden="true">▶</span></span><span class="video-title">Inside the SWEAT circuit</span></a></div><h3 class="section-label">YouTube Shorts</h3><div class="shorts"><a class="video feature" href="https://www.youtube.com/shorts/uO9NfFeXdmw"><span class="preview"><img loading="lazy" src="https://i.ytimg.com/vi/uO9NfFeXdmw/frame0.jpg" alt=""><span class="play" aria-hidden="true">▶</span></span><span class="video-title">Working out with Melissa</span></a>
+<a class="video feature" href="https://www.youtube.com/shorts/gusjZGZ-QbQ"><span class="preview"><img loading="lazy" src="https://i.ytimg.com/vi/gusjZGZ-QbQ/frame0.jpg" alt=""><span class="play" aria-hidden="true">▶</span></span><span class="video-title">Wednesday circuit training</span></a></div></section></main><script>
+const rail = document.querySelector('.offers');
+const cards = Array.from(rail.children);
+const dots = Array.from(document.querySelectorAll('.dots button'));
+function selectDot(index) {
+  dots.forEach((dot, i) => dot.setAttribute('aria-pressed', String(i === index)));
+}
+rail.addEventListener('scroll', () => selectDot(rail.scrollLeft > (rail.scrollWidth - rail.clientWidth) / 2 ? 1 : 0), {passive:true});
+dots.forEach((dot, i) => dot.addEventListener('click', () => rail.scrollTo({left:cards[i].offsetLeft - cards[0].offsetLeft})));
+</script></body></html>
