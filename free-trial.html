@@ -69,21 +69,7 @@
 }
 @media(min-width:801px){#punch-trial-hero .pth-wrap{aspect-ratio:16/9.225}}
 </style>
-<style>
-#plp .trial-goals,#plp .trial-visit{padding:clamp(36px,6vw,76px) max(5%,calc((100% - 1120px)/2));font-family:Barlow,Arial,sans-serif}
-#plp .trial-goals{background:#171719;color:#fff}
-#plp .trial-goals h2,#plp .trial-visit h2{font:900 clamp(34px,5vw,64px)/1 'Barlow Condensed',Arial,sans-serif;margin:0 0 22px;text-transform:uppercase}
-.goal-pair{display:grid;grid-template-columns:1fr 1fr;gap:14px}
-.goal-card{position:relative;isolation:isolate;overflow:hidden;border-radius:12px;display:grid;align-content:end;min-height:clamp(220px,28vw,330px);padding:24px;background:#252526}
-.goal-card img,.goal-card:after{position:absolute;inset:0;width:100%;height:100%;z-index:-1;object-fit:cover}
-.goal-card:after{content:"";background:linear-gradient(0deg,rgba(7,7,8,.98),rgba(7,7,8,.65) 34%,transparent 85%)}
-.goal-card h3,.visit-list h3{font:800 30px/1.05 'Barlow Condensed',Arial,sans-serif;margin:0 0 7px}
-.goal-card p,.visit-list p{font:400 16px/1.45 Barlow,Arial,sans-serif;margin:0;max-width:42ch}
-#plp .trial-visit{background:#f6f2ed;color:#181818;scroll-margin-top:80px}
-.visit-list{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin:0 0 24px;padding:0}
-.visit-list li{border-top:3px solid #ce292b;padding-top:14px}
-@media(max-width:650px){.goal-pair,.visit-list{grid-template-columns:1fr}.goal-card{min-height:190px;padding:18px}.visit-list{gap:16px}}
-</style>
+
 </head>
 <body>
 <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-K4PVZXT" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
@@ -107,21 +93,33 @@
 </div>
 
 <div id="plp">
-  <section class="trial-goals" aria-labelledby="trial-goals-title">
-    <h2 id="trial-goals-title">What do you want to work on?</h2>
-    <div class="goal-pair">
-      <article class="goal-card"><img src="/assets/punch-pittsburgh-11.webp" alt="" loading="lazy"><h3>Build your cardio</h3><p>Put on the gloves and find your rhythm on the heavy bag. FIGHT gives you round after round of non-contact boxing at your pace.</p></article>
-      <article class="goal-card"><img src="/assets/punch-pittsburgh-2.webp" alt="" loading="lazy"><h3>Get stronger</h3><p>Choose TRAIN to pair boxing with strength work, or try SWEAT for a mix of weights, boxing and conditioning stations.</p></article>
+  <section class="s dark ad-difference" aria-labelledby="trial-benefits-title">
+    <div class="si">
+      <span class="lbl">Boxing + strength at PUNCH</span>
+      <h2 class="h2" id="trial-benefits-title" style="color:#fff">Get stronger.<br><span>Feel it outside the gym.</span></h2>
+      <div class="diff-grid">
+        <article class="diff-card">
+          <svg width="44" height="44" fill="none" stroke="#f54a46" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 64 72" aria-hidden="true"><path d="M21 49C11 42 10 28 16 16 20 7 28 4 38 7c12 3 16 13 15 26-1 8-5 14-9 19v12H22V51Z"/><path d="M22 53h22M22 59h22M23 65h20M19 20c6-2 10 2 9 9l-2 8M32 9l-3 8"/></svg>
+          <h3 class="diff-title">Go more rounds</h3><p class="diff-desc">Learn a combination on the heavy bag, catch your breath, then go again. Those rounds build endurance and give you a place to let the day’s stress go.</p>
+        </article>
+        <article class="diff-card">
+          <svg width="44" height="44" fill="none" stroke="#f54a46" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 80 72" aria-hidden="true"><path d="M8 28v17m10-26v35m10-42v49m24-49v49m10-42v35m10-26v17M28 36h24"/></svg>
+          <h3 class="diff-title">Build everyday strength</h3><p class="diff-desc">Squat, lift and carry with a coach guiding your form. Choose weights that challenge you today and build up as you get stronger.</p>
+        </article>
+        <article class="diff-card">
+          <svg width="44" height="44" fill="none" stroke="#f54a46" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 80 72" aria-hidden="true"><circle cx="40" cy="22" r="11"/><path d="M22 59v-9c0-11 8-18 18-18s18 7 18 18v9Zm-9-36a9 9 0 1 0 8 14M59 14a9 9 0 1 1 8 14M22 37C10 34 4 42 4 52v7h11m43-22c12-3 18 5 18 15v7H65"/></svg>
+          <h3 class="diff-title">Find your rhythm</h3><p class="diff-desc">Train alongside people working toward their own goals. Your coach sets the round, you set the pace, and everyone finishes together.</p>
+        </article>
+      </div>
     </div>
   </section>
-  <section class="trial-visit" id="trial-steps" aria-labelledby="trial-visit-title">
-    <h2 id="trial-visit-title">Your first class at PUNCH</h2>
-    <ol class="visit-list">
-      <li><h3>Book your first workout</h3><p>Pick a class that fits your goal and your schedule. You can start with one free class or try a full week.</p></li>
-      <li><h3>Come 10 minutes early</h3><p>Your coach will show you around, help you get gloves and introduce you to your bag. Wear workout clothes and bring water.</p></li>
-      <li><h3>Enjoy the rounds</h3><p>Follow your coach, take breaks when you need them and have some fun. By the last round, you’ll know what you want to work on next time.</p></li>
-    </ol>
-    <a class="btn-red" href="#landing-schedule">Schedule your first class &rarr;</a>
+  <section class="s off" id="trial-steps" aria-labelledby="trial-start-title">
+    <div class="si" style="text-align:center;max-width:760px">
+      <span class="lbl c">Your first workout</span>
+      <h2 class="h2" id="trial-start-title">Pick a class.<br><span>We’ll show you the ropes.</span></h2>
+      <p class="sub" style="margin:0 auto 24px">Book a class and come 10 minutes early. We’ll show you around, get you set up with gloves and teach you the first punches. Bring water and workout clothes. Your coach will take it from there.</p>
+      <a class="btn-red" href="#landing-schedule">Schedule your first class &rarr;</a>
+    </div>
   </section>
 
   <div class="s off ad-trials" id="trial-options" data-section="trialcta">
