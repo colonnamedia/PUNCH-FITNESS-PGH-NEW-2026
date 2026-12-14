@@ -286,7 +286,7 @@ function blogPageHtml(p, ogFallback){
       if(entry.isDirectory()){addSitewideTour(file);continue;}
       if(!entry.name.endsWith(".html"))continue;
       let html=fs.readFileSync(file,"utf8");
-      if(!html.includes('src="/tour-newsletter.js"') && html.includes("</body>")){
+      if(!html.includes('href="https://punchpgh.com/links"') && !html.includes('src="/tour-newsletter.js"') && html.includes("</body>")){
         html=html.replace("</body>",'<script src="/tour-newsletter.js" defer></script>\n</body>');
         fs.writeFileSync(file,html);
       }
