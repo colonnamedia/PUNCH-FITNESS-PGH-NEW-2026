@@ -8,26 +8,33 @@
 <link rel="stylesheet" href="/punch.css">
 <style>
 *{box-sizing:border-box}body{margin:0;background:#131315;color:#f9f5ec;font:500 16px/1.45 Barlow,Arial,sans-serif}
-main{max-width:780px;margin:auto;padding:0 clamp(16px,4vw,36px) 52px}header{text-align:center;padding:30px 0 18px}header img{display:block;width:188px;height:auto;margin:auto}header p{margin:10px 0 0}
+main{max-width:720px;margin:auto;padding:0 clamp(16px,4vw,36px) 52px}header{text-align:center;padding:30px 0 18px}header img{display:block;width:188px;height:auto;margin:auto}header p{margin:10px 0 0}
 a{color:inherit;text-decoration:none}a:focus-visible,.offers:focus-visible{outline:3px solid #ffb85c;outline-offset:-4px}
 .website,.other a,.card{border-radius:var(--r-lg,20px)}.website,.other a{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:16px 22px;font:800 22px/1.1 'Barlow Condensed',sans-serif;text-transform:uppercase}
 .website{background:#bd2329;color:white}.other{display:grid;gap:10px}.other a{border:1px solid #494949;background:#212123}.other a span{color:#f45752}
 h1,.card h2,.price{font:900 clamp(36px,6vw,52px)/.96 'Barlow Condensed',sans-serif;text-transform:uppercase;margin:0}h1{margin:28px 0 14px}
 .offers{display:grid;grid-auto-flow:column;grid-auto-columns:calc((100% - 14px)/2);gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:2px 0 12px;margin-bottom:12px;scrollbar-color:#bf292f #29292b}
-.card{scroll-snap-align:start;min-height:350px;display:flex;flex-direction:column;align-items:flex-start;gap:14px;padding:22px;color:#19191b;background:#f8f5ef;border:1px solid #ded9d2}
+.card{scroll-snap-align:start;min-height:350px;display:flex;flex-direction:column;align-items:flex-start;gap:14px;padding:22px;color:#faf7f1;background:#202023;border:1px solid #434348}
 .card .offer-head{display:flex;align-items:center;gap:12px;width:100%}
 .card img{width:60px;height:60px;flex:none;object-fit:cover;border-radius:10px}
 .card h2{font-size:clamp(26px,4vw,34px)}
-.card .price{display:block;font-size:28px;color:#ac2026;margin-top:5px}
+.card .price{display:block;font-size:28px;color:#ff7778;margin-top:5px}
 .card p{margin:0;font-size:16px;line-height:1.4}
-.card ul{list-style:disc;padding-left:18px;margin:0;font-size:15px;line-height:1.45}
-.card li+li{margin-top:5px}.card li::marker{color:#b72229}
-.action{display:block;background:#b62228;color:white;border-radius:8px;padding:10px 16px;font-weight:800;margin-top:auto}
+.card ul{color:#dedbda;list-style:disc;padding-left:18px;margin:0;font-size:15px;line-height:1.45}
+.card li+li{margin-top:5px}.card li::marker{color:#ff7778}
+.action{display:block;background:#b62228;color:white;border-radius:8px;padding:10px 16px;font-weight:800;margin-top:auto;width:100%;text-align:center}
 @media(max-width:600px){header{padding-top:20px}header img{width:90px}.offers{grid-auto-columns:78%;gap:12px}.card{padding:18px}}
+
+.section-label{display:flex;align-items:center;gap:14px;margin:28px 0 16px;color:#ff7778;font:800 16px/1.2 'Barlow Condensed',sans-serif;letter-spacing:.09em;text-transform:uppercase}
+.section-label::before,.section-label::after{content:"";flex:1;height:1px;background:#454549}
+.feature{background:#202023;border:1px solid #434348;border-radius:var(--r-lg,20px);overflow:hidden;margin-top:14px}
+.channel,.video-title{display:block;padding:14px 18px;font-weight:750}.channel{display:flex;align-items:center;justify-content:space-between;gap:8px}.channel small{color:#eee;background:#39393d;padding:5px 10px;border-radius:18px}
+.preview{position:relative;display:block}.preview img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover}.play{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);display:grid;place-items:center;width:52px;height:52px;background:#faf7f1;color:#151517;border-radius:50%;box-shadow:0 2px 12px #0006}
+.video{display:block}.card:hover,.feature:focus-within,.other a:hover{border-color:#dc5759}
 </style></head><body><main>
 <header><picture><source media="(max-width:760px)" srcset="/assets/punch-badge-square.svg"><img src="/assets/punch-badge-wide.svg" alt="PUNCH Boxing &amp; Fitness"></picture><p>South Hills · Pittsburgh, PA</p></header>
 <a class="website" href="/">Visit the PUNCH website <span aria-hidden="true">→</span></a>
-<section aria-labelledby="offers-title"><h1 id="offers-title">Choose your trial.</h1>
+<section aria-labelledby="offers-title"><h1 class="section-label" id="offers-title">Choose your trial</h1>
 <div class="offers" tabindex="0" role="region" aria-label="Trial offers">
 <a class="card" href="https://punchpgh.pushpress.com/go/plans/plan_c63218daed254b">
   <div class="offer-head"><img src="/assets/punch-pittsburgh-11-mobile.webp" width="60" height="60" alt=""><div><h2>First class</h2><span class="price">Free</span></div></div>
@@ -40,5 +47,11 @@ h1,.card h2,.price{font:900 clamp(36px,6vw,52px)/.96 'Barlow Condensed',sans-ser
   <span class="action">Start your week →</span>
 </a>
 </div></section>
+<h2 class="section-label">Programs &amp; coaching</h2>
 <nav class="other" aria-label="Programs and coaching"><a href="/youth-boxing-camp">Youth Boxing <span aria-hidden="true">→</span></a><a href="/senior-fitness-and-boxing-pittsburgh">Senior Fit &amp; Parkinson’s Boxing <span aria-hidden="true">→</span></a><a href="/careers">Interested in coaching at PUNCH? <span aria-hidden="true">→</span></a></nav>
-</main></body></html>
+<section aria-labelledby="featured"><h2 class="section-label" id="featured">Featured on YouTube</h2>
+<article class="feature"><a class="channel" href="https://youtube.com/@pittsburghpunch"><span>@pittsburghpunch</span><small>View channel ↗</small></a>
+<a class="video" href="https://www.youtube.com/watch?v=0DcYzEEfR1Q"><span class="preview"><img loading="lazy" src="https://i.ytimg.com/vi/0DcYzEEfR1Q/hqdefault.jpg" alt=""><span aria-hidden="true" class="play">▶</span></span><span class="video-title">Inside a Full Class at PUNCH</span></a></article>
+<article class="feature"><a class="channel" href="https://youtube.com/@pittsburghpunch"><span>@pittsburghpunch</span><small>View channel ↗</small></a>
+<a class="video" href="https://www.youtube.com/watch?v=R0XoemfxAUI"><span class="preview"><img loading="lazy" src="https://i.ytimg.com/vi/R0XoemfxAUI/hqdefault.jpg" alt=""><span aria-hidden="true" class="play">▶</span></span><span class="video-title">Fight. Train. Sweat. Repeat.</span></a></article>
+</section></main></body></html>
