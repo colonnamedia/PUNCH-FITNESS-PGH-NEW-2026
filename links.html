@@ -11,44 +11,44 @@
 main{max-width:720px;margin:auto;padding:0 clamp(16px,4vw,36px) 52px}header{text-align:center;padding:30px 0 18px}header img{display:block;width:188px;height:auto;margin:auto}header p{margin:10px 0 0}
 a{color:inherit;text-decoration:none}a:focus-visible,.offers:focus-visible{outline:3px solid #ffb85c;outline-offset:-4px}
 .website,.other a,.card{border-radius:var(--r-lg,20px)}.website,.other a{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:16px 22px;font:800 22px/1.1 'Barlow Condensed',sans-serif;text-transform:uppercase}
-.website{background:#bd2329;color:white}.other{display:grid;gap:10px}.other a{border:1px solid #494949;background:#212123}.other a span{color:#f45752}
+.website{background:#ce2930;color:white}.other{display:grid;gap:10px}.other a{border:1px solid #494949;background:#212123}.other a span{color:#ff615c}
 h1,.card h2,.price{font:900 clamp(36px,6vw,52px)/.96 'Barlow Condensed',sans-serif;text-transform:uppercase;margin:0}h1{margin:28px 0 14px}
-.offers{display:grid;grid-auto-flow:column;grid-auto-columns:calc((100% - 14px)/2);gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:2px 0 12px;margin-bottom:12px;scrollbar-color:#bf292f #29292b}
+.offers{display:grid;grid-auto-flow:column;grid-auto-columns:calc((100% - 14px)/2);gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:2px 0 12px;margin-bottom:12px;scrollbar-color:#d02f36 #29292b}
 .card{scroll-snap-align:start;min-height:350px;display:flex;flex-direction:column;align-items:flex-start;gap:14px;padding:22px;color:#faf7f1;background:#202023;border:1px solid #434348}
 .card .offer-head{display:flex;align-items:center;gap:12px;width:100%}
 .card img{width:60px;height:60px;flex:none;object-fit:cover;border-radius:10px}
 .card h2{font-size:clamp(26px,4vw,34px)}
-.card .price{display:block;font-size:28px;color:#ff7778;margin-top:5px}
+.card .price{display:block;font-size:28px;color:#ff8182;margin-top:5px}
 .card p{margin:0;font-size:16px;line-height:1.4}
 .card ul{color:#dedbda;list-style:disc;padding-left:18px;margin:0;font-size:15px;line-height:1.45}
-.card li+li{margin-top:5px}.card li::marker{color:#ff7778}
-.action{display:block;background:#b62228;color:white;border-radius:8px;padding:10px 16px;font-weight:800;margin-top:auto;width:100%;text-align:center}
+.card li+li{margin-top:5px}.card li::marker{color:#ff8182}
+.action{display:block;background:#c7272e;color:white;border-radius:8px;padding:10px 16px;font-weight:800;margin-top:auto;width:100%;text-align:center}
 @media(max-width:600px){header{padding-top:20px}header img{width:90px}.offers{grid-auto-columns:78%;gap:12px}.card{padding:18px}}
 
-.section-label{display:flex;align-items:center;gap:14px;margin:28px 0 16px;color:#ff7778;font:800 16px/1.2 'Barlow Condensed',sans-serif;letter-spacing:.09em;text-transform:uppercase}
+.section-label{display:flex;align-items:center;gap:14px;margin:28px 0 16px;color:#ff8182;font:800 16px/1.2 'Barlow Condensed',sans-serif;letter-spacing:.09em;text-transform:uppercase}
 .section-label::before,.section-label::after{content:"";flex:1;height:1px;background:#454549}
 .feature{background:#202023;border:1px solid #434348;border-radius:var(--r-lg,20px);overflow:hidden;margin-top:14px}
 .channel,.video-title{display:block;padding:14px 18px;font-weight:750}.channel{display:flex;align-items:center;justify-content:space-between;gap:8px}.channel small{color:#eee;background:#39393d;padding:5px 10px;border-radius:18px}
 .preview{position:relative;display:block}.preview img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover}.play{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);display:grid;place-items:center;width:52px;height:52px;background:#faf7f1;color:#151517;border-radius:50%;box-shadow:0 2px 12px #0006}
-.video{display:block}.card:hover,.feature:focus-within,.other a:hover{border-color:#dc5759}
+.video{display:block}.card:hover,.feature:focus-within,.other a:hover{border-color:#e86163}
 
 .card{min-width:0;padding:0;gap:0;overflow:hidden;border-radius:16px}
 .card .offer-head{display:block;position:relative;aspect-ratio:4/3;overflow:hidden;background:#29292c}
 .card .offer-head img{display:block;width:100%;height:100%;object-fit:cover;border-radius:0}
 .card .offer-head::after{content:"";position:absolute;inset:0;background:linear-gradient(205deg,rgba(0,0,0,.7),transparent 44%);pointer-events:none}
 .card .offer-head .price{position:absolute;right:16px;top:14px;z-index:1;font:750 20px/1.2 Barlow,Arial,sans-serif}
-.card .read-more{color:#ff8585;font-weight:700;cursor:pointer}.card details{margin:9px 18px 0}.card details p{padding:8px 0 0}.shorts:has(> :only-child){grid-template-columns:minmax(0,360px);justify-content:center}
+.card .read-more{color:#ff8f8f;font-weight:700;cursor:pointer}.card details{margin:9px 18px 0}.card details p{padding:8px 0 0}.shorts:has(> :only-child){grid-template-columns:minmax(0,360px);justify-content:center}
 
 .card .price{margin:0;color:#fff;font-size:30px}
 .card h2{padding:18px 18px 8px}.card p{padding:0 18px;color:#e0dedb}
-.card ul{list-style:none;margin:16px 18px;padding:0}.card li{position:relative;padding-left:22px}.card li::before{content:"✓";position:absolute;left:0;color:#ff7778}
+.card ul{list-style:none;margin:16px 18px;padding:0}.card li{position:relative;padding-left:22px}.card li::before{content:"✓";position:absolute;left:0;color:#ff8182}
 .card small{padding:0 18px 14px;color:#c6c5c5;margin-top:auto}
 .actions{display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:0 14px 16px;width:100%}
-.actions a{border-radius:9px;padding:12px 4px;text-align:center;font-weight:750;font-size:15px}.details{background:#353539;color:white}.signup{background:#bf242b;color:white}
+.actions a{border-radius:9px;padding:12px 4px;text-align:center;font-weight:750;font-size:15px}.details{background:#353539;color:white}.signup{background:#d02a32;color:white}
 .dots{display:none}.videos,.shorts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.videos .feature,.shorts .feature{margin:0}.shorts .preview img{aspect-ratio:9/16}
 @media(max-width:600px){.offers{grid-auto-columns:78%;scrollbar-width:none;margin:0}.offers::-webkit-scrollbar{display:none}.dots{display:flex;justify-content:center}.dots button{border:0;background:transparent;padding:8px;cursor:pointer}.dots button::after{content:"";display:block;width:7px;height:7px;background:#727276;border-radius:8px}.dots button[aria-pressed=true]::after{width:19px;background:#f6efea}.videos{grid-template-columns:1fr}.shorts .video-title{font-size:15px;padding:10px}}
 @media(min-width:601px){.videos > :first-child{grid-column:1/-1}}
-.class-film{margin:0 0 16px;background:#202023;border:1px solid #434348;border-radius:16px;overflow:hidden}.class-film iframe{display:block;width:100%;height:auto;aspect-ratio:16/9;border:0}.film-links{display:flex;flex-wrap:wrap;justify-content:space-between;padding:0 14px}.film-links a{padding:12px 0;font-weight:750}.film-links a:last-child{color:#ff8585}
+.class-film{margin:0 0 16px;background:#202023;border:1px solid #434348;border-radius:16px;overflow:hidden}.class-film iframe{display:block;width:100%;height:auto;aspect-ratio:16/9;border:0}.film-links{display:flex;flex-wrap:wrap;justify-content:space-between;padding:0 14px}.film-links a{padding:12px 0;font-weight:750}.film-links a:last-child{color:#ff8f8f}
 </style></head><body><main>
 <header><picture><source media="(max-width:760px)" srcset="/assets/punch-badge-square.svg"><img src="/assets/punch-badge-wide.svg" alt="PUNCH Boxing &amp; Fitness"></picture><p>South Hills · Pittsburgh, PA</p></header>
 <section class="class-film" aria-label="Inside a full class at PUNCH">
