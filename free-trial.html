@@ -70,6 +70,19 @@
 @media(min-width:801px){#punch-trial-hero .pth-wrap{aspect-ratio:16/9.225}}
 </style>
 
+<style>
+#plp .trial-benefits{background:linear-gradient(110deg,#aa1c22,#cb282c 65%,#ad1920);color:white;padding:clamp(30px,4vw,54px) 24px}
+#plp .trial-benefits .si{display:grid;grid-template-columns:1fr 1fr;gap:clamp(22px,5vw,78px);max-width:1100px}
+#plp .trial-benefits h2,#plp .trial-how h3{font:900 clamp(26px,3.3vw,42px)/1 'Barlow Condensed',sans-serif;text-transform:uppercase;margin:0 0 10px}
+#plp .trial-benefits p,#plp .trial-how li p{font:500 16px/1.5 Barlow,sans-serif;margin:0;max-width:49ch}
+#plp .trial-benefits .si>div+div{border-left:1px solid #ffffff66;padding-left:clamp(22px,4vw,56px)}
+#plp .trial-how{background:#fff;color:#19191b;scroll-margin-top:90px}
+#plp .trial-how ol{counter-reset:visit;display:grid;grid-template-columns:repeat(3,1fr);gap:24px;list-style:none;padding:0;margin:30px 0 0}
+#plp .trial-how li{counter-increment:visit;border:1px solid #e3dfda;border-radius:var(--r-lg,20px);padding:22px}
+#plp .trial-how li:before{content:"0" counter(visit);display:block;font:900 32px/1 'Barlow Condensed',sans-serif;color:#bd252a;margin-bottom:12px}
+#plp .trial-how h3{font-size:26px}#plp .trial-how h3 a{color:inherit}
+@media(max-width:700px){#plp .trial-benefits .si,#plp .trial-how ol{grid-template-columns:1fr}#plp .trial-benefits .si>div+div{padding:20px 0 0;border-left:0;border-top:1px solid #ffffff66}#plp .trial-how ol{gap:10px}#plp .trial-how li{padding:16px 18px 16px 64px;position:relative}#plp .trial-how li:before{position:absolute;left:16px;top:17px}}
+</style>
 </head>
 <body>
 <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-K4PVZXT" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
@@ -93,32 +106,21 @@
 </div>
 
 <div id="plp">
-  <section class="s dark ad-difference" aria-labelledby="trial-benefits-title">
+  <section class="stats-bar trial-benefits" aria-label="Cardio and strength at PUNCH">
     <div class="si">
-      <span class="lbl">Boxing + strength at PUNCH</span>
-      <h2 class="h2" id="trial-benefits-title" style="color:#fff">Get stronger.<br><span>Feel it outside the gym.</span></h2>
-      <div class="diff-grid">
-        <article class="diff-card">
-          <svg width="44" height="44" fill="none" stroke="#f54a46" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 64 72" aria-hidden="true"><path d="M21 49C11 42 10 28 16 16 20 7 28 4 38 7c12 3 16 13 15 26-1 8-5 14-9 19v12H22V51Z"/><path d="M22 53h22M22 59h22M23 65h20M19 20c6-2 10 2 9 9l-2 8M32 9l-3 8"/></svg>
-          <h3 class="diff-title">Go more rounds</h3><p class="diff-desc">Learn a combination on the heavy bag, catch your breath, then go again. Those rounds build endurance and give you a place to let the day’s stress go.</p>
-        </article>
-        <article class="diff-card">
-          <svg width="44" height="44" fill="none" stroke="#f54a46" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 80 72" aria-hidden="true"><path d="M8 28v17m10-26v35m10-42v49m24-49v49m10-42v35m10-26v17M28 36h24"/></svg>
-          <h3 class="diff-title">Build everyday strength</h3><p class="diff-desc">Squat, lift and carry with a coach guiding your form. Choose weights that challenge you today and build up as you get stronger.</p>
-        </article>
-        <article class="diff-card">
-          <svg width="44" height="44" fill="none" stroke="#f54a46" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 80 72" aria-hidden="true"><circle cx="40" cy="22" r="11"/><path d="M22 59v-9c0-11 8-18 18-18s18 7 18 18v9Zm-9-36a9 9 0 1 0 8 14M59 14a9 9 0 1 1 8 14M22 37C10 34 4 42 4 52v7h11m43-22c12-3 18 5 18 15v7H65"/></svg>
-          <h3 class="diff-title">Find your rhythm</h3><p class="diff-desc">Train alongside people working toward their own goals. Your coach sets the round, you set the pace, and everyone finishes together.</p>
-        </article>
-      </div>
+      <div><h2>Boxing is your cardio.</h2><p>Walk, jog, run, sprint. Think of each round on the bag like a change of pace. Start at your speed and build from there.</p></div>
+      <div><h2>Strength for the long run.</h2><p>Lift alongside your boxing rounds to build muscle, get stronger and support your long-term weight-loss goals.</p></div>
     </div>
   </section>
-  <section class="s off" id="trial-steps" aria-labelledby="trial-start-title">
-    <div class="si" style="text-align:center;max-width:760px">
-      <span class="lbl c">Your first workout</span>
-      <h2 class="h2" id="trial-start-title">Pick a class.<br><span>We’ll show you the ropes.</span></h2>
-      <p class="sub" style="margin:0 auto 24px">Book a class and come 10 minutes early. We’ll show you around, get you set up with gloves and teach you the first punches. Bring water and workout clothes. Your coach will take it from there.</p>
-      <a class="btn-red" href="#landing-schedule">Schedule your first class &rarr;</a>
+  <section class="s trial-how" id="trial-steps" aria-labelledby="trial-start-title">
+    <div class="si">
+      <span class="lbl">Your first workout</span>
+      <h2 class="h2" id="trial-start-title">Choose your trial.<br><span>Let’s get you moving.</span></h2>
+      <ol>
+        <li><h3><a href="#trial-options">Choose your trial →</a></h3><p>Start with one free class or take a week of unlimited classes for $19.99.</p></li>
+        <li><h3><a href="#landing-schedule">Pick a class →</a></h3><p>Find a time that works for you and reserve your spot.</p></li>
+        <li><h3>Come 10 minutes early.</h3><p>We’ve got the gear. Your coach will show you around, get you set up and help you have fun from the first round.</p></li>
+      </ol>
     </div>
   </section>
 
