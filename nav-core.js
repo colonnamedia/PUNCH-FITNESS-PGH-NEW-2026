@@ -373,9 +373,70 @@
     return true;
   }
 
+  function holidayGiftSeason(date) {
+    var parts = new Intl.DateTimeFormat("en-US", {
+      timeZone: "America/New_York", year: "numeric", month: "numeric", day: "numeric"
+    }).formatToParts(date);
+    var local = {};
+    parts.forEach(function (part) { local[part.type] = Number(part.value); });
+    return local.month === 12 && local.day >= 8 ? local.year : 0;
+  }
+
+  function scheduleHolidayGift(year) {
+    var key = "punch-holiday-gift-" + year;
+    try { if (localStorage.getItem(key)) return; } catch (e) {}
+    setTimeout(function () {
+      if (document.querySelector("dialog[open], .ps-ov, #pnDrawer.open") ||
+          document.activeElement.matches("input, textarea, select, [contenteditable=true]")) return;
+      var dialog = document.createElement("dialog");
+      dialog.id = "punch-holiday-gift";
+      dialog.setAttribute("aria-labelledby", "holiday-gift-title");
+      dialog.innerHTML = `
+        <style>
+          #punch-holiday-gift{box-sizing:border-box;position:fixed;inset:0;margin:auto;padding:0;border:1px solid #444;border-radius:18px;width:min(680px,calc(100% - 40px));max-width:none;max-height:calc(100dvh - 40px);overflow:auto;background:#181818;color:white;text-align:left;box-shadow:0 16px 70px #0007}
+          #punch-holiday-gift::backdrop{background:rgba(0,0,0,.65)}
+          #punch-holiday-gift .gift-layout{display:grid;grid-template-columns:40% 1fr}
+          #punch-holiday-gift img{display:block;width:100%;height:100%;object-fit:cover}
+          #punch-holiday-gift .gift-copy{padding:46px 28px 30px}
+          #punch-holiday-gift small{font:700 12px Barlow,Arial,sans-serif;letter-spacing:.16em;color:#ff7474}
+          #punch-holiday-gift h2{margin:9px 0 12px;color:white;font:900 clamp(32px,5vw,46px)/.98 'Barlow Condensed',sans-serif;text-transform:uppercase}
+          #punch-holiday-gift p{margin:0 0 20px;color:#eee;font:400 16px/1.45 Barlow,Arial,sans-serif}
+          #punch-holiday-gift a{display:inline-block;padding:13px 20px;border-radius:9px;background:#d92b2b;color:white;font:800 18px 'Barlow Condensed',sans-serif;text-transform:uppercase;text-decoration:none}
+          #punch-holiday-gift button{position:absolute;right:8px;top:8px;display:grid;place-items:center;padding:0;width:44px;height:44px;border:1px solid #ffffff55;border-radius:50%;background:#171717;color:white;font:30px/1 Arial;cursor:pointer}
+          #punch-holiday-gift :focus-visible{outline:3px solid white;outline-offset:2px}
+          @media(max-width:600px){#punch-holiday-gift{width:min(380px,calc(100% - 36px))}#punch-holiday-gift .gift-layout{grid-template-columns:1fr}#punch-holiday-gift img{height:clamp(88px,18dvh,148px);object-position:center 40%}#punch-holiday-gift .gift-copy{padding:20px}#punch-holiday-gift a{display:block;text-align:center}}
+        </style>
+        <div class="gift-layout">
+          <img src="/assets/punch-pittsburgh-6-mobile.webp" alt="">
+          <div class="gift-copy"><small>HOLIDAYS AT PUNCH</small>
+            <h2 id="holiday-gift-title">Give them a reason to hit the bags.</h2>
+            <p>This holiday, give someone a class to look forward to. They can use a PUNCH gift card for workouts, a membership, or gym gear.</p>
+            <a href="/gift-cards">Shop gift cards</a>
+          </div>
+        </div>
+        <button type="button" aria-label="Close holiday gift card offer" autofocus>&times;</button>`;
+      function remember() { try { localStorage.setItem(key, "1"); } catch (e) {} }
+      dialog.querySelector("a").addEventListener("click", remember);
+      dialog.querySelector("button").addEventListener("click", function () { dialog.close(); });
+      dialog.addEventListener("click", function (event) {
+        if (event.target !== dialog) return;
+        var r = dialog.getBoundingClientRect();
+        if (event.clientX < r.left || event.clientX > r.right || event.clientY < r.top || event.clientY > r.bottom) dialog.close();
+      });
+      dialog.addEventListener("close", function () { remember(); dialog.remove(); });
+      document.body.appendChild(dialog);
+      dialog.showModal();
+    }, POP_DELAY);
+  }
+
   function initPopups() {
     var skipAuto = /\/admin|\/24-hour-special|\/trial\b|\/free-trial\b|\/punch-ad-trials\b|\/boxing-fitness-pittsburgh\b/.test(location.pathname);
     if (skipAuto) return;
+    var season = holidayGiftSeason(new Date());
+    if (season) {
+      if (!/^\/gift-cards(?:\.html)?\/?$/.test(location.pathname)) scheduleHolidayGift(season);
+      return;
+    }
     var cfg = window.PUNCH_CONFIG || {};
     if (!cfg.SUPABASE_URL || !cfg.SUPABASE_ANON_KEY || cfg.SUPABASE_URL.indexOf("YOUR-PROJECT") !== -1) {
       buildPopup();
