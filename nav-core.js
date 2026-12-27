@@ -429,11 +429,69 @@
     }, POP_DELAY);
   }
 
+  function scheduleFirstClassPopup() {
+    var hero = document.querySelector("#plp .vhero");
+    var key = "punch-first-class-visit";
+    if (!hero || !window.IntersectionObserver) return;
+    try { if (sessionStorage.getItem(key)) return; } catch (e) {}
+    var observer = new IntersectionObserver(function (entries) {
+      var entry = entries[entries.length - 1];
+      if (entry.isIntersecting || entry.boundingClientRect.bottom > 0) return;
+      observer.disconnect();
+      if (document.querySelector("dialog[open], .ps-ov, #pnDrawer.open") ||
+          document.activeElement.matches("input, textarea, select, [contenteditable=true]")) return;
+      var dialog = document.createElement("dialog");
+      dialog.id = "first-class-popup";
+      dialog.setAttribute("aria-labelledby", "first-class-heading");
+      dialog.innerHTML = `
+        <style>
+          #first-class-popup{box-sizing:border-box;position:fixed;inset:0;margin:auto;padding:0;width:min(750px,calc(100% - 40px));max-width:none;max-height:calc(100dvh - 40px);overflow:auto;border:1px solid #e3323b;border-radius:20px;background:#101114;color:#fff;box-shadow:0 20px 80px #0008;text-align:left}
+          #first-class-popup::backdrop{background:#08090bc2}
+          #first-class-popup .fc-layout{display:grid;grid-template-columns:40% 1fr}
+          #first-class-popup img{display:block;width:100%;height:100%;object-fit:cover}
+          #first-class-popup .fc-copy{padding:48px 30px 32px}
+          #first-class-popup h2{margin:0;color:white;font:900 clamp(33px,4vw,49px)/.98 'Barlow Condensed',sans-serif;text-transform:uppercase}
+          #first-class-popup h2 span{display:block;color:#ff525b}
+          #first-class-popup p{margin:16px 0 22px;color:#f3efeb;font:400 17px/1.45 Barlow,Arial,sans-serif}
+          #first-class-popup a{display:inline-block;padding:13px 20px;border-radius:10px;background:#cf232e;color:#fff;text-decoration:none;text-transform:uppercase;font:800 19px 'Barlow Condensed',sans-serif}
+          #first-class-popup button{position:absolute;right:8px;top:8px;width:44px;height:44px;display:grid;place-items:center;padding:0;border:1px solid #ffffff70;border-radius:50%;background:#16171a;color:white;font:28px Arial;cursor:pointer}
+          #first-class-popup :focus-visible{outline:3px solid white;outline-offset:2px}
+          @media(max-width:600px){#first-class-popup{width:min(390px,calc(100% - 36px))}#first-class-popup .fc-layout{grid-template-columns:1fr}#first-class-popup img{height:clamp(100px,23dvh,185px);object-position:50% 42%}#first-class-popup .fc-copy{padding:22px}#first-class-popup a{display:block;text-align:center}}
+        </style>
+        <div class="fc-layout">
+          <img src="/assets/punch-pittsburgh-2-mobile.webp" alt="Strength training with a barbell at PUNCH">
+          <div class="fc-copy">
+            <h2 id="first-class-heading">Boxing cardio.<br>Strength training.<span>Pick your day.</span></h2>
+            <p>Hit the bags, lift weights, or do both in one class. Pick a class on the schedule, choose your trial, and register.</p>
+            <a href="/schedule">Find My First Class &rarr;</a>
+          </div>
+        </div>
+        <button type="button" aria-label="Close first class popup" autofocus>&times;</button>`;
+      dialog.querySelector("button").addEventListener("click", function () { dialog.close(); });
+      dialog.addEventListener("click", function (event) {
+        if (event.target !== dialog) return;
+        var bounds = dialog.getBoundingClientRect();
+        if (event.clientX < bounds.left || event.clientX > bounds.right ||
+            event.clientY < bounds.top || event.clientY > bounds.bottom) dialog.close();
+      });
+      dialog.addEventListener("close", function () { dialog.remove(); });
+      document.body.appendChild(dialog);
+      dialog.showModal();
+      try { sessionStorage.setItem(key, "1"); } catch (e) {}
+    });
+    observer.observe(hero);
+  }
+
   function initPopups() {
     var skipAuto = /\/admin|\/24-hour-special|\/trial\b|\/free-trial\b|\/punch-ad-trials\b|\/boxing-fitness-pittsburgh\b/.test(location.pathname);
     if (skipAuto) return;
     var season = holidayGiftSeason(new Date());
     // The 2026 gift card promotion ended early. Resume the annual schedule in 2027.
+    var onLanding = /^\/(index(\.html)?)?$/.test(location.pathname);
+    if (onLanding && (!season || season === 2026)) {
+      scheduleFirstClassPopup();
+      return;
+    }
     if (season === 2026) return;
     if (season) {
       if (!/^\/gift-cards(?:\.html)?\/?$/.test(location.pathname)) scheduleHolidayGift(season);
@@ -445,7 +503,6 @@
       return;
     }
     var isDesktop = window.matchMedia ? window.matchMedia("(min-width: 761px)").matches : (window.innerWidth || 0) >= 761;
-    var onLanding = /^\/(index(\.html)?)?$/.test(location.pathname);
     fetch(cfg.SUPABASE_URL + "/rest/v1/popups?select=*&order=sort.asc", {
       headers: { apikey: cfg.SUPABASE_ANON_KEY, Authorization: "Bearer " + cfg.SUPABASE_ANON_KEY }
     }).then(function (r) {
