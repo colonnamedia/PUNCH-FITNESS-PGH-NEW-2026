@@ -433,6 +433,8 @@
     var skipAuto = /\/admin|\/24-hour-special|\/trial\b|\/free-trial\b|\/punch-ad-trials\b|\/boxing-fitness-pittsburgh\b/.test(location.pathname);
     if (skipAuto) return;
     var season = holidayGiftSeason(new Date());
+    // The 2026 gift card promotion ended early. Resume the annual schedule in 2027.
+    if (season === 2026) return;
     if (season) {
       if (!/^\/gift-cards(?:\.html)?\/?$/.test(location.pathname)) scheduleHolidayGift(season);
       return;
